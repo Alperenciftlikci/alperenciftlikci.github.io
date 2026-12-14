@@ -1,6 +1,150 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Alperen Ciftlikci — Games</title></head>
-<body style="font-family:system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 16px;line-height:1.5">
-<h1>Alperen Ciftlikci</h1>
-<p>Independent mobile games for Android.</p>
-</body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alperen Ciftlikci — Cozy mobile games</title>
+<meta name="description" content="Cozy, relaxing mobile games by independent developer Alperen Ciftlikci: Cozy Pet Hotel and Nomad Beekeeper.">
+<meta property="og:title" content="Alperen Ciftlikci — Cozy mobile games">
+<meta property="og:description" content="Cozy, relaxing mobile games: run a tiny hotel for cute animals, or a honey farm on the road.">
+<meta property="og:image" content="https://alperenciftlikci.github.io/img/cozy-pet-hotel/shot1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/cozy-pet-hotel/icon.png">
+<style>
+  :root{--ink:#3b2f2a;--soft:#6f6059;--bg:#fff8f1;--card:#ffffff;--line:#f1e3d6;--accent:#ff8a5c}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{background:radial-gradient(1200px 400px at 20% -10%,#ffe0c7 0,transparent 60%),radial-gradient(900px 380px at 100% 0,#d9f2e6 0,transparent 60%)}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:12px}
+  nav .brand{font-weight:800;font-size:18px;text-decoration:none}
+  nav .links a{margin-left:18px;text-decoration:none;color:var(--soft);font-weight:600}
+  nav .links a:hover{color:var(--ink)}
+  .hero{padding:40px 0 72px;text-align:center}
+  .hero h1{font-size:clamp(32px,6vw,56px);line-height:1.1;margin:0 0 14px;letter-spacing:-.5px}
+  .hero p{font-size:clamp(17px,2.4vw,20px);color:var(--soft);max-width:620px;margin:0 auto}
+  .icons{display:flex;gap:18px;justify-content:center;margin-top:30px}
+  .icons img{width:84px;height:84px;border-radius:22px;box-shadow:0 10px 30px rgba(120,70,40,.18);transition:transform .2s}
+  .icons a:hover img{transform:translateY(-4px) rotate(-3deg)}
+  section{padding:48px 0}
+  h2{font-size:28px;margin:0 0 26px}
+  .game{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px;margin-bottom:28px;box-shadow:0 12px 40px rgba(120,70,40,.07)}
+  .game .top{display:flex;gap:18px;align-items:center;margin-bottom:18px}
+  .game .top img{width:76px;height:76px;border-radius:20px;flex:none}
+  .game h3{margin:0;font-size:24px}
+  .tag{display:inline-block;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;background:#fff0e6;color:#a8461c;margin-top:6px}
+  .game p.desc{margin:0 0 18px;color:var(--soft);font-size:17px}
+  .feat{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+  .feat li{background:#f5fbf8;border:1px solid #dff1e8;color:#2f6b52;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
+  .shots{display:grid;gap:14px;grid-template-columns:repeat(3,1fr)}
+  .shots img{width:100%;height:auto;border-radius:18px;border:1px solid var(--line);display:block}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+  .btn{display:inline-block;padding:11px 18px;border-radius:14px;font-weight:700;text-decoration:none;border:2px solid var(--line);background:#fff}
+  .btn:hover{border-color:var(--accent)}
+  .note{font-size:14px;color:var(--soft);margin-top:12px}
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px}
+  .box h3{margin-top:0}
+  footer{padding:36px 0 50px;color:var(--soft);font-size:14px;text-align:center}
+  footer a{margin:0 8px}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+  @media (max-width:720px){
+    .shots{gap:8px}
+    .shots.landscape{grid-template-columns:1fr}
+    .about{grid-template-columns:1fr}
+    .game{padding:20px;border-radius:22px}
+    nav .links a{margin-left:12px}
+  }
+  @media (max-width:420px){nav{flex-wrap:wrap}nav .links a{margin-left:0;margin-right:14px}.game .top img{width:60px;height:60px}.game h3{font-size:20px}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="#games">Alperen Ciftlikci</a>
+      <div class="links"><a href="#games">Games</a><a href="#about">About</a><a href="#privacy">Privacy</a></div>
+    </nav>
+    <div class="hero">
+      <h1>Cozy games for calm moments</h1>
+      <p>Small, gentle mobile games by an independent developer: cute animals, soft colours, no rush and no pressure. Play a few relaxing minutes, then come back tomorrow.</p>
+      <div class="icons">
+        <a href="#cozy-pet-hotel"><img src="img/cozy-pet-hotel/icon.png" alt="Cozy Pet Hotel" width="84" height="84"></a>
+        <a href="#nomad-beekeeper"><img src="img/nomad-beekeeper/icon.png" alt="Nomad Beekeeper" width="84" height="84"></a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="games" aria-labelledby="games-h">
+    <h2 id="games-h">Games</h2>
+
+    <article class="game" id="cozy-pet-hotel">
+      <div class="top">
+        <img src="img/cozy-pet-hotel/icon.png" alt="" width="76" height="76">
+        <div><h3>Cozy Pet Hotel</h3><span class="tag">Android · in closed testing on Google Play</span></div>
+      </div>
+      <p class="desc">Run a tiny hotel for cute animals. Kitties, bunnies, pandas and many more fluffy guests check in. Feed, bathe and tuck them in, renovate every room all the way to royal, decorate it your way and watch your hotel grow into a whole estate.</p>
+      <ul class="feat"><li>24 adorable guests</li><li>Rooms from cosy to royal</li><li>Decor collections &amp; hotel themes</li><li>Daily gifts and tasks</li><li>39 languages</li></ul>
+      <div class="shots">
+        <img src="img/cozy-pet-hotel/shot1.jpg" alt="The hotel grows from a small house into a big estate" loading="lazy" width="540" height="960">
+        <img src="img/cozy-pet-hotel/shot2.jpg" alt="Rooms renovated all the way to royal" loading="lazy" width="540" height="960">
+        <img src="img/cozy-pet-hotel/shot3.jpg" alt="Decorating the hotel" loading="lazy" width="540" height="960">
+      </div>
+      <div class="actions">
+        <a class="btn" href="https://alperenciftlikci.github.io/cozy-pet-hotel-legal/privacy-policy.html">Privacy policy</a>
+      </div>
+    </article>
+
+    <article class="game" id="nomad-beekeeper">
+      <div class="top">
+        <img src="img/nomad-beekeeper/icon.png" alt="" width="76" height="76">
+        <div><h3>Nomad Beekeeper: Honey Farm</h3><span class="tag">Android · in closed testing on Google Play</span></div>
+      </div>
+      <p class="desc">A cozy honey farm seen from above. Tap busy hives to collect honey, fill jars and sell them at your market stall. Plant flowers, win ribbons at the weekly honey fair and drive your truck to new lands.</p>
+      <ul class="feat"><li>Relaxing farm loop</li><li>Honey fair ribbons</li><li>Travel to new lands</li><li>Short sessions</li><li>39 languages</li></ul>
+      <div class="shots landscape">
+        <img src="img/nomad-beekeeper/shot1.jpg" alt="Nomad Beekeeper gameplay" loading="lazy" width="960" height="540">
+        <img src="img/nomad-beekeeper/shot2.jpg" alt="Nomad Beekeeper gameplay" loading="lazy" width="960" height="540">
+        <img src="img/nomad-beekeeper/shot3.jpg" alt="Nomad Beekeeper gameplay" loading="lazy" width="960" height="540">
+      </div>
+      <div class="actions">
+        <a class="btn" href="https://alperenciftlikci.github.io/nomad-beekeeper-legal/privacy-policy.html">Privacy policy</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="about" aria-labelledby="about-h">
+    <h2 id="about-h">About</h2>
+    <div class="about">
+      <div class="box">
+        <h3>Who makes these games</h3>
+        <p>I'm Alperen Ciftlikci, an independent developer. I make calm, friendly games that anyone can pick up: one clear goal at a time, very little text, and nothing that punishes you for taking a break.</p>
+      </div>
+      <div class="box">
+        <h3>Fair play</h3>
+        <p>All games are free to play. Optional purchases add cosmetics or speed things up and are never required to progress. There are no paid random loot boxes, and ads are rare and mostly optional.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy" aria-labelledby="privacy-h">
+    <h2 id="privacy-h">Privacy &amp; support</h2>
+    <div class="box">
+      <p>Each game has its own privacy policy, which also explains how to contact the developer for support or data requests.</p>
+      <p><a href="https://alperenciftlikci.github.io/cozy-pet-hotel-legal/privacy-policy.html">Cozy Pet Hotel privacy policy</a><br>
+         <a href="https://alperenciftlikci.github.io/nomad-beekeeper-legal/privacy-policy.html">Nomad Beekeeper privacy policy</a></p>
+      <p class="note">Authorized ad sellers: <a href="app-ads.txt">app-ads.txt</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Alperen Ciftlikci · <a href="#games">Games</a><a href="#privacy">Privacy</a><a href="app-ads.txt">app-ads.txt</a></div>
+</footer>
+</body>
+</html>
